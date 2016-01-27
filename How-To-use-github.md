@@ -27,8 +27,8 @@
 - GitHub OAuth 做第三方登录
   - [https://developer.github.com/v3/oauth/](https://developer.github.com/v3/oauth/)
 
-- GitHub URL 短网址[http://git.io/]
-  - (http://git.io/)
+- GitHub URL 短网址
+  - [http://git.io/](http://git.io/)
 - GitHub Webhooks 自动部署
   - [https://developer.github.com/webhooks/](https://developer.github.com/webhooks/)
 
